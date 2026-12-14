@@ -52,11 +52,11 @@ in CI.<br>
 <td><a href="https://playslike.vercel.app"><img src="https://raw.githubusercontent.com/VRAJ8/my-portfolio/main/public/images/player-scout.webp" alt="Player Scout"></a></td>
 <td>
 
-**Player Scout**: finds the footballers who play like any player you name<br>
+**[Player Scout](https://github.com/VRAJ8/player-scout)**: finds the footballers who play like any player you name<br>
 1,865 players across Europe's top five leagues, compared on every pass, tackle, take-on and shot over their last
-15 matches. Similarity search runs entirely in the browser, checked against the Python model on every answer.
-105 tests in CI.<br>
-`Python` `TypeScript` `Similarity search` `Data pipelines` · **[Live](https://playslike.vercel.app)**
+15 matches. Its own machine-learned xG model values every shot, an LLM writes scouting reports that are fact-checked
+before publishing, and the similarity search runs in the browser, checked against Python on every answer. 226 tests in CI.<br>
+`Python` `Machine learning` `LLMs` `Similarity search` `TypeScript` · **[Live](https://playslike.vercel.app)**
 
 </td>
 </tr>
