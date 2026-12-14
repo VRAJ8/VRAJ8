@@ -1,16 +1,97 @@
-## Hi there 👋
+## Hi, I'm Vraj Patel
 
-<!--
-**VRAJ8/VRAJ8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI/ML and full-stack engineer.** MS in Applied Data Intelligence at San José State. I build LLM apps, AI agents and
+machine learning systems, and the web products around them, end to end.
 
-Here are some ideas to get you started:
+🟢 **Open to software engineering, AI and ML roles for Summer 2027, anywhere in the US.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Portfolio](https://my-portfolio-nine-omega-25.vercel.app) · [LinkedIn](https://www.linkedin.com/in/vraj-patel-86338a25a/) · San José, CA
+
+---
+
+### Featured work
+
+<table>
+<tr>
+<td width="38%"><a href="https://fair-shot.vercel.app"><img src="https://raw.githubusercontent.com/VRAJ8/fair-shot/main/docs/screenshots/hero.webp" alt="Fair Shot"></a></td>
+<td>
+
+**[Fair Shot](https://github.com/VRAJ8/fair-shot)**: NBA pay vs. value, from the players' side<br>
+An LLM agent answers questions in plain English by writing sandboxed, read-only SQL. Underneath it, ML salary
+projections beat two baselines on seasons they never saw, and 16 seasons from two sources are reconciled with 99.99%
+of player-seasons matched. A scrollytelling React site tells the story.<br>
+`Python` `LLM agents` `Machine learning` `SQL` `React` `D3` · **[Live](https://fair-shot.vercel.app)**
+
+</td>
+</tr>
+<tr>
+<td><a href="https://codevigil.netlify.app"><img src="https://raw.githubusercontent.com/VRAJ8/CodeGuardAI/main/docs/media/cover.webp" alt="CodeGuard AI"></a></td>
+<td>
+
+**[CodeGuard AI](https://github.com/VRAJ8/CodeGuardAI)**: an AI security scanner that grades your repo A–F<br>
+Finds vulnerable code, leaked secrets and risky dependencies in one pass, maps each finding to the OWASP Top 10, and
+has an LLM triage the results and write copy-paste fixes. Runs as a web app, a CLI and a GitHub Action.<br>
+`Python` `FastAPI` `LLMs` `React` `GitHub Actions` · **[Live](https://codevigil.netlify.app)**
+
+</td>
+</tr>
+<tr>
+<td><a href="https://github.com/VRAJ8/BeastModeMotors"><img src="https://raw.githubusercontent.com/VRAJ8/BeastModeMotors/main/docs/screenshots/sale-flow.gif" alt="Beast Mode Motors"></a></td>
+<td>
+
+**[Beast Mode Motors](https://github.com/VRAJ8/BeastModeMotors)**: a verified, transferable history for every car<br>
+A full-stack car passport and private-sale marketplace: an LLM reads receipts into service records, VIN lookups pull
+recalls, repair shops verify work through signed links, and deal rooms with a scam shield protect buyers. 270 tests
+in CI.<br>
+`PHP` `Laravel` `LLMs` `PostgreSQL` `Tailwind CSS` `Docker` · **[Live](https://beast-mode-motors.onrender.com)**
+
+</td>
+</tr>
+<tr>
+<td><a href="https://playslike.vercel.app"><img src="https://raw.githubusercontent.com/VRAJ8/my-portfolio/main/public/images/player-scout.webp" alt="Player Scout"></a></td>
+<td>
+
+**Player Scout**: finds the footballers who play like any player you name<br>
+1,865 players across Europe's top five leagues, compared on every pass, tackle, take-on and shot over their last
+15 matches. Similarity search runs entirely in the browser, checked against the Python model on every answer.
+105 tests in CI.<br>
+`Python` `TypeScript` `Similarity search` `Data pipelines` · **[Live](https://playslike.vercel.app)**
+
+</td>
+</tr>
+<tr>
+<td><a href="https://github.com/VRAJ8/smokestream"><img src="https://raw.githubusercontent.com/VRAJ8/smokestream/main/paper/figures/season_2020.png" alt="SmokeStream"></a></td>
+<td>
+
+**[SmokeStream](https://github.com/VRAJ8/smokestream)**: what real-time wildfire smoke alerts cost<br>
+A real-time pipeline over live air-quality sensors, measured against an identical hindsight pipeline. Over the 2020
+Bay Area fire season, alerts were 88% precise and arrived a median 99 minutes before the official reading.<br>
+`Python` `Spark` `Real-time streaming` `SQL` `Cloud` · team project
+
+</td>
+</tr>
+</table>
+
+Also: **[my portfolio](https://my-portfolio-nine-omega-25.vercel.app)**, built with React, TypeScript and Three.js, and
+**[Study Spots SJ](https://github.com/VRAJ8/study-spots-sj)**, a custom WordPress theme with 0 accessibility
+violations and a Lighthouse accessibility score of 100 ([live](https://vraj8.github.io/study-spots-sj/)).
+
+### Open source, writing and research
+
+- **pyjanitor:** [adds `winsorize` to cap outliers by quantile or IQR](https://github.com/pyjanitor-devs/pyjanitor/pull/1872) (in review)
+- **Writing:** [*Never Wait for Completeness*](https://vraj8.github.io/dataflow-model-blog/), what Google's Dataflow Model taught me about real-time alerts
+- **Publication:** *Blockchain in Education: Leveraging Blockchain for Immutable Certifications*, IEEE MoSICom 2025
+- **Certification:** AWS Certified Developer – Associate
+
+### Experience
+
+- **Software Development Intern**, Hunexture · Jan–Apr 2026: an enterprise management and collaboration platform, from data modeling to deployment (Node.js, Express, MongoDB)
+- **Full Stack Software Developer Intern**, BrainyBeam Infotech · May–Jul 2025: MERN web modules on a delivery team
+- **PHP Laravel Developer Intern**, Techomax Solutions · May–Jul 2024: backend systems and relational data models
+
+### Toolkit
+
+**AI and ML:** LLMs, RAG, AI agents and tool use, prompt engineering, LangChain, Hugging Face, scikit-learn, TensorFlow<br>
+**Full stack:** TypeScript, JavaScript, React, Next.js, Node.js, FastAPI, Tailwind CSS, REST APIs, Three.js<br>
+**Data:** Python, SQL, pandas, PostgreSQL, MongoDB<br>
+**Cloud and DevOps:** AWS, Docker, GitHub Actions, Vercel, Linux
