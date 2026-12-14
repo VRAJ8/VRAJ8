@@ -5,7 +5,7 @@ machine learning systems, and the web products around them, end to end.
 
 🟢 **Open to software engineering, AI and ML roles for Summer 2027, anywhere in the US.**
 
-[Portfolio](https://my-portfolio-nine-omega-25.vercel.app) · [LinkedIn](https://www.linkedin.com/in/vraj-patel-86338a25a/) · San José, CA
+[Portfolio](https://vrajahir.netlify.app) · [LinkedIn](https://www.linkedin.com/in/vraj-patel-86338a25a/) · San José, CA
 
 ---
 
@@ -72,7 +72,7 @@ Bay Area fire season, alerts were 88% precise and arrived a median 99 minutes be
 </tr>
 </table>
 
-Also: **[my portfolio](https://my-portfolio-nine-omega-25.vercel.app)**, built with React, TypeScript and Three.js, and
+Also: **[my portfolio](https://vrajahir.netlify.app)**, built with React, TypeScript and Three.js, and
 **[Study Spots SJ](https://github.com/VRAJ8/study-spots-sj)**, a custom WordPress theme with 0 accessibility
 violations and a Lighthouse accessibility score of 100 ([live](https://vraj8.github.io/study-spots-sj/)).
 
