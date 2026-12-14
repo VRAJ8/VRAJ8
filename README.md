@@ -17,10 +17,11 @@ machine learning systems, and the web products around them, end to end.
 <td>
 
 **[Fair Shot](https://github.com/VRAJ8/fair-shot)**: NBA pay vs. value, from the players' side<br>
-An LLM agent answers questions in plain English by writing sandboxed, read-only SQL. Underneath it, ML salary
+An LLM agent answers questions in plain English: it retrieves the project's methodology notes (RAG), writes
+sandboxed, read-only SQL for the numbers, and cites both. Underneath it, ML salary
 projections beat two baselines on seasons they never saw, and 16 seasons from two sources are reconciled with 99.99%
 of player-seasons matched. A scrollytelling React site tells the story.<br>
-`Python` `LLM agents` `Machine learning` `SQL` `React` `D3` · **[Live](https://fair-shot.vercel.app)**
+`Python` `LLM agents` `RAG` `Machine learning` `SQL` `React` · **[Live](https://fair-shot.vercel.app)**
 
 </td>
 </tr>
