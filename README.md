@@ -5,7 +5,7 @@ machine learning systems, and the web products around them, end to end.
 
 🟢 **Open to software engineering, AI and ML roles for Summer 2027, anywhere in the US.**
 
-[Portfolio](https://vrajahir.netlify.app) · [LinkedIn](https://www.linkedin.com/in/vraj-patel-86338a25a/) · San José, CA
+[Portfolio](https://vrajahir.netlify.app) · [LinkedIn](https://www.linkedin.com/in/vraj8/) · San José, CA
 
 ---
 
