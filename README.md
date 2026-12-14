@@ -67,7 +67,7 @@ in CI.<br>
 **[SmokeStream](https://github.com/VRAJ8/smokestream)**: what real-time wildfire smoke alerts cost<br>
 A real-time pipeline over live air-quality sensors, measured against an identical hindsight pipeline. Over the 2020
 Bay Area fire season, alerts were 88% precise and arrived a median 99 minutes before the official reading.<br>
-`Python` `Spark` `Real-time streaming` `SQL` `Cloud` · team project
+`Python` `Spark` `Real-time streaming` `SQL` `Cloud` · SJSU course project
 
 </td>
 </tr>
